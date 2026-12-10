@@ -1,0 +1,8 @@
+[package]
+name = "engine"
+description = "Core order book and matching engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
