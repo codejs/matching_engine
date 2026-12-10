@@ -1,0 +1,15 @@
+{
+  "name": "backend",
+  "private": true,
+  "version": "0.1.0",
+  "description": "pnpm wrapper around the Cargo workspace",
+  "scripts": {
+    "dev": "cargo run -p server",
+    "build": "cargo build --release",
+    "start": "cargo run --release -p server",
+    "test": "cargo test --workspace",
+    "lint": "cargo clippy --workspace --all-targets -- -D warnings",
+    "fmt": "cargo fmt --all",
+    "clean": "cargo clean"
+  }
+}
