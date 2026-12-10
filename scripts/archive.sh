@@ -7,7 +7,7 @@
 # The .git and .github folders are always excluded.
 #
 # Usage: scripts/archive.sh [-f tar.gz|zip] [-o output_dir] [-n name]
-#   -f  archive format (default: tar.gz)
+#   -f  archive format (default: zip)
 #   -o  output directory (default: <repo>/archives, which is gitignored)
 #   -n  base name (default: <repo-name>-<YYYYMMDD-HHMMSS>-<short-sha>)
 
@@ -17,7 +17,7 @@ usage() { sed -n '3,14p' "$0" | sed 's/^# \{0,1\}//'; exit "${1:-0}"; }
 
 repo_root="$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"
 repo_name="$(basename "$repo_root")"
-format="tar.gz"
+format="zip"
 out_dir="$repo_root/archives"
 name=""
 
